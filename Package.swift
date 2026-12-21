@@ -18,10 +18,10 @@ let package = Package(
     // Every dependency is pinned exactly; Dependabot proposes bumps as PRs.
     dependencies: [
         .package(url: "https://github.com/captains-chest/DictationCore.git", exact: "0.3.0"),
-        .package(url: "https://github.com/argmaxinc/WhisperKit.git", exact: "1.1.1"),
+        .package(url: "https://github.com/argmaxinc/WhisperKit.git", exact: "1.2.0"),
         // Parakeet TDT (Core ML). The NemoTextProcessing trait (a prebuilt text-normalisation binary
         // we don't use) is off, so only FluidAudio's own source is linked.
-        .package(url: "https://github.com/FluidInference/FluidAudio.git", exact: "0.18.4", traits: [])
+        .package(url: "https://github.com/FluidInference/FluidAudio.git", exact: "0.18.7", traits: [])
     ],
     targets: [
         // Typing into the host app's field through the keyboard's text document proxy. Depends only
